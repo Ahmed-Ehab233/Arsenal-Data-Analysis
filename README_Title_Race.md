@@ -3,6 +3,38 @@
 Page: **Title Race** (Arsenal vs Man City, 2025/26)
 Question: *How did Arsenal's points grow week by week compared with their rivals, and when did they go top for good?*
 
+## Answers (Question 1 of the brief)
+
+**How did Arsenal's points grow week by week compared with their rivals?**
+Steadily and always at or ahead of City. Matchweek = each team's own game number.
+
+| After matchweek | Arsenal | Man City | Man United | Aston Villa |
+|---|---|---|---|---|
+| 6 | 13 | 10 | 7 | 6 |
+| 10 | 25 | 19 | 17 | 15 |
+| 19 | 45 | 41 | 30 | 39 |
+| 29 | 64 | 60 | 51 | 51 |
+| 33 | 70 | 70 | 58 | 58 |
+| 38 (final) | 85 | 78 | 71 | 65 |
+
+- Arsenal were never behind City at the same matchweek. The only times they were level were matchweek 1 and **matchweek 33**.
+- The lead over City peaked at 7 points (matchweek 12, 22 and the final day).
+- City closed to level at matchweek 33, right after Arsenal's 1-2 loss at City on 19 April (Arsenal's matchweek 33 game, City's matchweek 32). Arsenal then won their last five games, taking 15 points in the last six to City's 11, and finished 7 clear.
+- Arsenal opened a lead early (25 points after 10 games vs City's 19) and held it, so the title wasn't only a late run.
+
+**When did they go top for good?**
+**Matchweek 7.** Arsenal were 1st after every game from matchweek 7 to 38 (by points, then goal difference). Before that they were 4th, 1st, 3rd, 2nd, 2nd, 2nd after matchweeks 1 to 6.
+
+**Arsenal vs Man City**
+- Final: 85 vs 78 points, a 7-point margin.
+- Head-to-head: Arsenal took only **1 point from 6** (1-1 at home on 21 Sep, 1-2 away on 19 Apr). They won the title without beating City, so the title was decided in the other 36 games.
+- 2024/25 for context: Arsenal drew 2-2 away and won 5-1 at home against City.
+
+**Limits**
+- Matchweek is a team's game number, not a calendar week, so postponed matches can put teams on different dates at the same matchweek. Positions are therefore approximate.
+- The standings tie-break is points then goal difference, not the official rules, so exact ties could differ from the published table.
+- Match results only: this page doesn't explain *why* Arsenal won more games (see the attack, defence and xG pages for that).
+
 ## 1. Data
 
 | Source | File | Season |
